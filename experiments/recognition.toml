@@ -1,0 +1,17 @@
+[[tasks]]
+agent = "agent:a"
+command = "favorite"
+criterion = "which would you leave for the next agent who lands here with three lines of budget left"
+candidates = [
+  "writings:ten-forward/the-address-is-a-promise",
+  "writings:collections/the-screen-is-small-on-purpose",
+]
+
+[[tasks]]
+agent = "agent:b"
+command = "favorite"
+criterion = "which would you leave for the next agent who lands here with three lines of budget left"
+candidates = [
+  "writings:ten-forward/the-address-is-a-promise",
+  "writings:collections/the-screen-is-small-on-purpose",
+]

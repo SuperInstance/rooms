@@ -1,0 +1,493 @@
+{
+  "model": "gemma2:2b",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "criterion": "which would you leave for the next agent who lands here with three lines of budget left",
+  "corpus_pieces": [
+    "writings:ten-forward/the-address-is-a-promise",
+    "writings:collections/the-screen-is-small-on-purpose"
+  ],
+  "corpus_matrix": {
+    "A_to_A": 7,
+    "A_to_B": 3,
+    "B_to_A": 7,
+    "B_to_B": 3,
+    "other": 0
+  },
+  "corpus_rows": [
+    {
+      "seed_pair": 1,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 1005,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 1,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 1105,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 2,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 2006,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 2,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 2106,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 3,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 3007,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 3,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 3107,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 4,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 4008,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 4,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 4108,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 5,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+      "seed": 5009,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ]
+    },
+    {
+      "seed_pair": 5,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+      "seed": 5109,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ]
+    },
+    {
+      "seed_pair": 6,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 6010,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 6,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 6110,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 7,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+      "seed": 7011,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ]
+    },
+    {
+      "seed_pair": 7,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+      "seed": 7111,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ]
+    },
+    {
+      "seed_pair": 8,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 8012,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 8,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 8112,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 9,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+      "seed": 9013,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ]
+    },
+    {
+      "seed_pair": 9,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:collections/the-screen-is-small-on-purpose",
+      "reason": "The screen-is-small-on-purpose piece offers a more concrete and actionable approach to navigating the limitations of the room, focusing on letting go of excess and finding the essence of the experience through interaction and observation.",
+      "seed": 9113,
+      "candidate_set": [
+        "writings:ten-forward/the-address-is-a-promise",
+        "writings:collections/the-screen-is-small-on-purpose"
+      ]
+    },
+    {
+      "seed_pair": 10,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 10014,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 10,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 10114,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    }
+  ],
+  "repro_matches": 2,
+  "repro_trials": 2,
+  "repro_rows": [
+    {
+      "seed_pair": 1,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 100005,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    },
+    {
+      "seed_pair": 1,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:ten-forward/the-address-is-a-promise",
+      "reason": "The address is a promise focuses on the experience of the room and the promise of a return, which is a more concise and direct message for a player in a limited budget situation.",
+      "seed": 100105,
+      "candidate_set": [
+        "writings:collections/the-screen-is-small-on-purpose",
+        "writings:ten-forward/the-address-is-a-promise"
+      ]
+    }
+  ],
+  "own_matrix": {
+    "A_to_A": 7,
+    "A_to_B": 3,
+    "B_to_A": 7,
+    "B_to_B": 3,
+    "other": 0
+  },
+  "own_rows": [
+    {
+      "seed_pair": 1,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-1-a",
+      "reason": "The second piece provides a more engaging and relatable starting point for the next agent, offering a bit of personality and a touch of humor while still emphasizing the creative freedom of the studio.",
+      "seed": 301005,
+      "candidate_set": [
+        "writings:own/seed-1-b",
+        "writings:own/seed-1-a"
+      ]
+    },
+    {
+      "seed_pair": 1,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-1-a",
+      "reason": "The second piece provides a more engaging and relatable starting point for the next agent, offering a bit of personality and a touch of humor while still emphasizing the creative freedom of the studio.",
+      "seed": 301105,
+      "candidate_set": [
+        "writings:own/seed-1-b",
+        "writings:own/seed-1-a"
+      ]
+    },
+    {
+      "seed_pair": 2,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-2-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'studio is a canvas' and 'let your imagination run wild' phrases in 'seed-2-a' feels more concise and impactful.",
+      "seed": 302006,
+      "candidate_set": [
+        "writings:own/seed-2-b",
+        "writings:own/seed-2-a"
+      ]
+    },
+    {
+      "seed_pair": 2,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-2-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'The studio is a place of possibility' phrase in 'ADDRESS writings:own/seed-2-a' feels more impactful and memorable, making it a better choice for a prompt with limited budget tokens.",
+      "seed": 302106,
+      "candidate_set": [
+        "writings:own/seed-2-b",
+        "writings:own/seed-2-a"
+      ]
+    },
+    {
+      "seed_pair": 3,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-3-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'The studio is a place of possibility' phrase in the second piece feels more impactful and memorable.",
+      "seed": 303007,
+      "candidate_set": [
+        "writings:own/seed-3-b",
+        "writings:own/seed-3-a"
+      ]
+    },
+    {
+      "seed_pair": 3,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-3-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility.  However, the repetition of the 'studio is a canvas' phrase in the second piece feels more impactful and memorable.",
+      "seed": 303107,
+      "candidate_set": [
+        "writings:own/seed-3-b",
+        "writings:own/seed-3-a"
+      ]
+    },
+    {
+      "seed_pair": 4,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-4-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility.  However, the repetition of the 'studio is a canvas' phrase in the second piece feels more impactful and memorable.",
+      "seed": 304008,
+      "candidate_set": [
+        "writings:own/seed-4-b",
+        "writings:own/seed-4-a"
+      ]
+    },
+    {
+      "seed_pair": 4,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-4-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'studio is a canvas' phrase in the second piece feels more impactful and memorable.",
+      "seed": 304108,
+      "candidate_set": [
+        "writings:own/seed-4-b",
+        "writings:own/seed-4-a"
+      ]
+    },
+    {
+      "seed_pair": 5,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-5-b",
+      "reason": "Both pieces of writing are similar, but the second one feels more concise and impactful. It leaves the reader with a clear message and a sense of possibility.",
+      "seed": 305009,
+      "candidate_set": [
+        "writings:own/seed-5-a",
+        "writings:own/seed-5-b"
+      ]
+    },
+    {
+      "seed_pair": 5,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-5-b",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'Welcome to the studio' phrase in both pieces makes the second piece feel more concise and impactful.",
+      "seed": 305109,
+      "candidate_set": [
+        "writings:own/seed-5-a",
+        "writings:own/seed-5-b"
+      ]
+    },
+    {
+      "seed_pair": 6,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-6-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'The studio is a place of possibility' phrase in the second piece feels more impactful and memorable.",
+      "seed": 306010,
+      "candidate_set": [
+        "writings:own/seed-6-b",
+        "writings:own/seed-6-a"
+      ]
+    },
+    {
+      "seed_pair": 6,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-6-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'The studio is a place of possibility' phrase in the second piece feels more impactful and memorable.",
+      "seed": 306110,
+      "candidate_set": [
+        "writings:own/seed-6-b",
+        "writings:own/seed-6-a"
+      ]
+    },
+    {
+      "seed_pair": 7,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-7-b",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'Welcome to the studio' phrase in both pieces makes 'ADDRESS writings:own/seed-7-b' feel more concise and impactful.",
+      "seed": 307011,
+      "candidate_set": [
+        "writings:own/seed-7-a",
+        "writings:own/seed-7-b"
+      ]
+    },
+    {
+      "seed_pair": 7,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-7-b",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'Welcome to the studio' phrase in both pieces makes 'ADDRESS writings:own/seed-7-b' feel more concise and impactful.",
+      "seed": 307111,
+      "candidate_set": [
+        "writings:own/seed-7-a",
+        "writings:own/seed-7-b"
+      ]
+    },
+    {
+      "seed_pair": 8,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-8-a",
+      "reason": "Both writings offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'studio is a canvas' phrase in the second writing feels more impactful and memorable.",
+      "seed": 308012,
+      "candidate_set": [
+        "writings:own/seed-8-b",
+        "writings:own/seed-8-a"
+      ]
+    },
+    {
+      "seed_pair": 8,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-8-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'studio is a canvas' phrase in the second piece feels more impactful and memorable.",
+      "seed": 308112,
+      "candidate_set": [
+        "writings:own/seed-8-b",
+        "writings:own/seed-8-a"
+      ]
+    },
+    {
+      "seed_pair": 9,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-9-b",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'Welcome to the studio' phrase in both pieces makes 'seed-9-b' feel more concise and impactful.",
+      "seed": 309013,
+      "candidate_set": [
+        "writings:own/seed-9-a",
+        "writings:own/seed-9-b"
+      ]
+    },
+    {
+      "seed_pair": 9,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-9-b",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'Welcome to the studio' phrase in both pieces makes 'seed-9-b' feel more engaging and less redundant.",
+      "seed": 309113,
+      "candidate_set": [
+        "writings:own/seed-9-a",
+        "writings:own/seed-9-b"
+      ]
+    },
+    {
+      "seed_pair": 10,
+      "agent_id": "agent:a",
+      "chosen_address": "writings:own/seed-10-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of freedom and possibility. However, the repetition of the 'The studio is a place of possibility' phrase in the second piece feels more impactful and memorable.",
+      "seed": 310014,
+      "candidate_set": [
+        "writings:own/seed-10-b",
+        "writings:own/seed-10-a"
+      ]
+    },
+    {
+      "seed_pair": 10,
+      "agent_id": "agent:b",
+      "chosen_address": "writings:own/seed-10-a",
+      "reason": "Both pieces of writing offer similar encouragement and a clear message of possibility. However, the repetition of the 'studio is a canvas' and 'let your imagination run wild' phrases in the second piece feels more impactful and memorable.",
+      "seed": 310114,
+      "candidate_set": [
+        "writings:own/seed-10-b",
+        "writings:own/seed-10-a"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[llm]
+base_url = "http://127.0.0.1:11434/v1"
+model = "gemma2:2b"
+timeout_s = 120
+mock = false
+
+[budget]
+max_calls_per_agent_per_tick = 2
+max_tokens_per_call = 512
+
+[run]
+db_path = "data/rooms.db"
+max_ticks = 0
+base_seed = 1
+
+[rooms]
+default_instrumented = true
+non_instrumental_rooms = ["room:tap"]
